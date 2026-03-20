@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "Compiling myCopier.cpp..."
+g++ -Wall myCopier.cpp -o myCopier
+echo "Done!"

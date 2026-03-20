@@ -1,0 +1,25 @@
+1. 
+    Statement
+        string a = "hello ";
+    creates a string object containing the text "hello "
+
+2.
+    Statement
+        string b(temp);
+    creates a string object that was initialized as a character array, containing "world!"
+
+3.
+    Statement
+        string c = a + b;
+    creates a string object that takes a and concatanates b, resulting in "hello world!"
+
+4.
+    Statement
+        if (string("cat")<string("dog"))
+    compares the strings "cat" and "dog", and does not execute the next statement because "cat" comes before "dog" lexiographically.
+
+5.
+    Statement
+        while(getline(ss, token,' '))
+    iterates through the "ss" stream, breaking up the string into tokens seperated by spaces, and allows each token to have some code run on it indivudually.
+
